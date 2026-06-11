@@ -1,0 +1,25 @@
+{
+  "$schema": "https://app.kilo.ai/config.json",
+  "model": "alibaba/glm-5.1",
+  "provider": {
+    "alibaba": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Alibaba Model Studio",
+      "options": {
+        "apiKey": "sk-ws-H.ILEHRI.IC0B.MEYCIQDkEkhDS0PU8275qUnuuGbnhM5j70SmZM8fBpDfhOp-rAIhAPiqs7LThJw8AGgSWNbTDHlno4YIhNsYDI7Nt75_nvMz",
+        "baseURL": "https://ws-ofsg0v70t7v2fk45.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1"
+      },
+      "models": {
+        "glm-5.1": {
+          "name": "glm-5.1"
+        }
+      }
+    }
+  },
+  "permission": {
+    "edit": "allow",
+    "bash": "allow",
+    "webfetch": "allow"
+  },
+  "autoupdate": false
+}
