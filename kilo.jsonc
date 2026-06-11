@@ -4,7 +4,7 @@
     "openrouter": {
       "type": "openrouter",
       "options": {
-        "apiKey": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI4MThlYjA2NS00YThkLTQ5YzgtODQ0MC03YmFiNTE5NzkyNDciLCJpYXQiOjE3ODExNTYxNzAsImV4cCI6MTc4MTE1OTc3MH0.9dNz6CzZROwp_1wwunJ8QJR6deay4c-boVpKs_YhSg4",
+        "apiKey": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI4MThlYjA2NS00YThkLTQ5YzgtODQ0MC03YmFiNTE5NzkyNDciLCJpYXQiOjE3ODExNTYxODIsImV4cCI6MTc4MTE1OTc4Mn0.tlULaCHkPNcimIdl78v8WPR3-_gktRCzJXCWlVlRkC0",
         "baseURL": "https://mds.fly.dev/api/openrouter"
       }
     }
