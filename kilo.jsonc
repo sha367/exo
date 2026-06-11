@@ -1,0 +1,14 @@
+{
+  "model": "openrouter/auto",
+  "provider": {
+    "openrouter": {
+      "type": "openrouter",
+      "options": {
+        "apiKey": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI4MThlYjA2NS00YThkLTQ5YzgtODQ0MC03YmFiNTE5NzkyNDciLCJpYXQiOjE3ODExNTY0MDIsImV4cCI6MTc4MTE2MDAwMn0.xl4rJLW2-dnv7nYpQEmg2E2MQMP2JV9KjH_MzuGQLFY",
+        "baseURL": "https://mds.fly.dev/api/openrouter"
+      }
+    }
+  },
+  "permission": "allow",
+  "autoupdate": false
+}
